@@ -138,6 +138,39 @@ Unico elenco personale delle librerie da ricordare.
   Quando usarla: modelli macro/micro dinamici, ricerca economica, studio personale di economia quantitativa.
   Versione attuale: 0.11.2.
 
+- **NumPyro** (`pip install numpyro`, import: `import numpyro; import numpyro.distributions as dist`)
+  Libreria di programmazione probabilistica leggera con backend NumPy/JAX. Versione "accelerata" di Pyro (PyTorch).
+  Sfrutta JAX per autograd, JIT compilation e supporto nativo GPU/TPU/CPU.
+  Funzionalità principali:
+  - NUTS (No-U-Turn Sampler) e HMC: MCMC efficiente per modelli continui, compilato JIT → molto più veloce di PyMC su grandi dataset
+  - MixedHMC: gestisce variabili latenti sia continue che discrete
+  - Variational Inference (SVI/ADVI): guide automatiche (AutoNormal, AutoDiagonalNormal, AutoMultivariateNormal, AutoIAFNormal)
+  - Nested Sampling tramite JAXNS (wrapper `NestedSampler`)
+  - Stein Variational Inference
+  - `numpyro.distributions`: ampio catalogo distribuzioni, compatibile con `torch.distributions`
+  - Effect handlers (`sample`, `param`, `plate`): stessa API di Pyro, adattata a JAX
+  - Reparametrizzazioni automatiche (LocScaleReparam, TransformReparam) per migliorare mixing MCMC
+  - Predictive: generazione predizioni posterior e prior predictive checks
+  Quando usarla: inferenza Bayesiana ad alte prestazioni (GPU/TPU), modelli gerarchici complessi, quando PyMC è troppo lento.
+  Nota: supporto Windows limitato (non testato ufficialmente). Versione attuale: 0.20.1.
+
+- **statsmodels** (`pip install statsmodels`, import: `import statsmodels.api as sm`)
+  Libreria statistica completa per stima, inferenza e test di modelli statistici ed econometrici.
+  Complementa SciPy con output dettagliati (p-value, intervalli di confidenza, diagnostiche).
+  Funzionalità principali:
+  - Regressione lineare: OLS, GLS, WLS, quantile regression, recursive least squares
+  - GLM: modelli lineari generalizzati (Poisson, Binomial, Gamma, ecc.)
+  - Modelli discreti: Logit, Probit, Multinomial Logit, Poisson, Negative Binomial, Zero-Inflated
+  - Serie temporali: AR, ARIMA, SARIMA, ARIMAX, VAR, VARMAX, VECM, Holt-Winters
+  - State Space framework completo: Dynamic Factor Models, Unobserved Components, Markov Switching (MSAR/HMM)
+  - Test su serie temporali: ADF, KPSS, cointegrazione, Ljung-Box, Durbin-Watson
+  - Analisi della sopravvivenza: Cox proportional hazards, Kaplan-Meier
+  - Multivariata: PCA, Factor Analysis, MANOVA, Canonical Correlation
+  - Kernel density estimation, GMM, imputation (MICE)
+  - Output in stile R con tabelle ASCII/LaTeX/HTML
+  Quando usarla: analisi econometrica classica, regressioni con inferenza statistica completa, modelli ARIMA/VAR, test su residui.
+  Versione attuale: 0.14.6.
+
 ---
 
 ## Template per nuove voci
