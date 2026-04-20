@@ -173,6 +173,20 @@ Unico elenco personale delle librerie da ricordare.
 
 ---
 
+## Roadmap: Junior Quant Analyst (Asset Management)
+
+Stack minimo consigliato per essere operativi come junior quant in asset management:
+
+- **numpy**, **pandas** — manipolazione dati e array numerici (fondamentali, non negoziabili)
+- **scipy**, **statsmodels** — test statistici, regressioni, modelli time series, ADF/KPSS
+- **cvxpy** — ottimizzazione convessa (portafoglio, mean-variance, vincoli lineari/quadratici)
+- **arch** — modelli GARCH, volatility forecasting, unit root e cointegration test
+- **pymc** *(opzionale)* — Bayesian modeling, utile per approcci probabilistici avanzati
+
+> Questo stack copre già il livello di un **junior quant serio in asset management**.
+
+---
+
 ## Template per nuove voci
 
 - **NomeLibreria** (`pip install nome`, import: `import nome`)
