@@ -1,6 +1,0 @@
-# Core utilities
-pip
-setuptools
-wheel
-python-dotenv
-requests

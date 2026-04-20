@@ -1,6 +1,0 @@
-# Data and analytics
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn

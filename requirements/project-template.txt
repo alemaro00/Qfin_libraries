@@ -1,4 +1,0 @@
-# Copy this file into a project-specific requirements list
-python-dotenv
-requests
-pytest

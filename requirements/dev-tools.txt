@@ -1,5 +1,0 @@
-# Development tools
-black
-ruff
-pytest
-ipykernel
